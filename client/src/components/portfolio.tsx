@@ -1,10 +1,11 @@
 import { ExternalLink } from "lucide-react";
+import trippitScreenshot from "@assets/Screenshot (3)_1755805190185.png";
 
 const portfolioItems = [
   {
     title: "Trippit",
     description: "Hazard tracking application for locating and pinning potholes and road hazards with community reporting features.",
-    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    image: trippitScreenshot,
     color: "cyber-cyan",
     technologies: ["React Native", "Geolocation", "Firebase"]
   },
