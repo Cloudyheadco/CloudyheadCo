@@ -3,10 +3,10 @@ import { ExternalLink } from "lucide-react";
 const portfolioItems = [
   {
     title: "Trippit",
-    description: "Travel planning and itinerary management application with collaborative features and real-time updates.",
-    image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    description: "Hazard tracking application for locating and pinning potholes and road hazards with community reporting features.",
+    image: "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     color: "cyber-cyan",
-    technologies: ["React", "Node.js", "MongoDB"]
+    technologies: ["React Native", "Geolocation", "Firebase"]
   },
   {
     title: "Astara Natal Chart App",
