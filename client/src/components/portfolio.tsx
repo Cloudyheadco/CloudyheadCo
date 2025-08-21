@@ -2,46 +2,39 @@ import { ExternalLink } from "lucide-react";
 
 const portfolioItems = [
   {
-    title: "NeoCommerce Platform",
-    description: "Full-stack e-commerce solution with real-time inventory, AI recommendations, and secure payment processing.",
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    title: "Trippit",
+    description: "Travel planning and itinerary management application with collaborative features and real-time updates.",
+    image: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     color: "cyber-cyan",
     technologies: ["React", "Node.js", "MongoDB"]
   },
   {
-    title: "CyberAnalytics AI",
-    description: "Advanced analytics dashboard with machine learning insights and predictive modeling capabilities.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-    color: "cyber-pink",
-    technologies: ["Python", "TensorFlow", "D3.js"]
-  },
-  {
-    title: "QuantumChat Mobile",
-    description: "Secure messaging app with end-to-end encryption and real-time communication features.",
-    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-    color: "cyber-green",
-    technologies: ["React Native", "Firebase", "WebRTC"]
-  },
-  {
-    title: "DefiVault Protocol",
-    description: "Decentralized finance platform with smart contracts for yield farming and liquidity mining.",
-    image: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    title: "Astara Natal Chart App",
+    description: "Astrological chart generation and interpretation app with personalized insights and cosmic guidance.",
+    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     color: "cyber-purple",
-    technologies: ["Solidity", "Web3.js", "Ethereum"]
+    technologies: ["React Native", "Python", "API Integration"]
   },
   {
-    title: "NexusCloud Architecture",
-    description: "Scalable microservices architecture with auto-scaling, monitoring, and disaster recovery.",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-    color: "cyber-cyan",
-    technologies: ["AWS", "Kubernetes", "Docker"]
-  },
-  {
-    title: "SmartGrid IoT System",
-    description: "Internet of Things platform for smart home automation with AI-powered energy optimization.",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    title: "TerraPulse: Schumann Resonance",
+    description: "Earth frequency monitoring application tracking Schumann resonance patterns and environmental data.",
+    image: "https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     color: "cyber-green",
-    technologies: ["Arduino", "MQTT", "Node-RED"]
+    technologies: ["React", "D3.js", "Real-time Data"]
+  },
+  {
+    title: "Void",
+    description: "Minimalist digital workspace and productivity app focused on distraction-free content creation.",
+    image: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    color: "cyber-pink",
+    technologies: ["React", "Electron", "Local Storage"]
+  },
+  {
+    title: "Lost Paws",
+    description: "Pet recovery platform connecting lost pet owners with local community members and shelters.",
+    image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    color: "cyber-cyan",
+    technologies: ["React Native", "Firebase", "Geolocation"]
   }
 ];
 
