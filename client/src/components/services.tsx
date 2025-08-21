@@ -1,4 +1,4 @@
-import { Code, Smartphone, Brain, Settings, UserCheck, Check } from "lucide-react";
+import { Code, Smartphone, Brain, Settings, UserCheck, Palette, Check } from "lucide-react";
 
 const services = [
   {
@@ -36,6 +36,13 @@ const services = [
     description: "User engagement and retention strategies through personalized experiences and loyalty systems.",
     color: "cyber-pink",
     features: ["User Analytics", "Engagement Tracking", "Loyalty Programs", "Personalization"]
+  },
+  {
+    icon: Palette,
+    title: "SquareSpace Design",
+    description: "Professional SquareSpace website design and customization with modern aesthetics and user-friendly layouts.",
+    color: "cyber-purple",
+    features: ["Custom Templates", "Brand Integration", "Mobile Responsive", "SEO Optimization"]
   }
 ];
 

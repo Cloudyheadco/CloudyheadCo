@@ -217,6 +217,7 @@ export default function Contact() {
                             <SelectItem value="ai-ml">AI & Machine Learning</SelectItem>
                             <SelectItem value="automated-tasks">Automated Tasks</SelectItem>
                             <SelectItem value="retainment">Retainment Solutions</SelectItem>
+                            <SelectItem value="squarespace-design">SquareSpace Design</SelectItem>
                           </SelectContent>
                         </Select>
                         <FormMessage />
