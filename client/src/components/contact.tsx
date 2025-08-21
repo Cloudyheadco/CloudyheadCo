@@ -215,7 +215,6 @@ export default function Contact() {
                             <SelectItem value="web-development">Web Development</SelectItem>
                             <SelectItem value="mobile-apps">Mobile Apps</SelectItem>
                             <SelectItem value="ai-ml">AI & Machine Learning</SelectItem>
-                            <SelectItem value="game-development">Game Development</SelectItem>
                             <SelectItem value="automated-tasks">Automated Tasks</SelectItem>
                             <SelectItem value="retainment">Retainment Solutions</SelectItem>
                           </SelectContent>

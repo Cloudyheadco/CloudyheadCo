@@ -1,4 +1,4 @@
-import { Code, Smartphone, Brain, Gamepad2, Settings, UserCheck, Check } from "lucide-react";
+import { Code, Smartphone, Brain, Settings, UserCheck, Check } from "lucide-react";
 
 const services = [
   {
@@ -22,13 +22,7 @@ const services = [
     color: "cyber-green",
     features: ["Neural Networks", "Data Analysis", "Computer Vision", "NLP Processing"]
   },
-  {
-    icon: Gamepad2,
-    title: "Game Development",
-    description: "Interactive games and entertainment applications with engaging gameplay mechanics and immersive experiences.",
-    color: "cyber-purple",
-    features: ["Unity & Unreal Engine", "2D/3D Graphics", "Multiplayer Systems", "Cross-Platform Games"]
-  },
+
   {
     icon: Settings,
     title: "Automated Tasks",
