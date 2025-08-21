@@ -1,4 +1,5 @@
 import { ExternalLink } from "lucide-react";
+import { Link } from "wouter";
 import trippitScreenshot from "@assets/Screenshot (3)_1755805190185.png";
 
 const portfolioItems = [
@@ -38,6 +39,15 @@ const portfolioItems = [
     technologies: ["React Native", "Firebase", "Geolocation"]
   }
 ];
+
+// Helper function to convert title to URL slug
+const getProjectSlug = (title: string): string => {
+  return title.toLowerCase()
+    .replace(/[^\w\s-]/g, '') // Remove special characters except spaces and hyphens
+    .replace(/\s+/g, '-') // Replace spaces with hyphens
+    .replace(/--+/g, '-') // Replace multiple hyphens with single hyphen
+    .trim();
+};
 
 export default function Portfolio() {
   return (
@@ -84,12 +94,13 @@ export default function Portfolio() {
                     </span>
                   ))}
                 </div>
-                <button 
+                <Link 
+                  href={`/project/${getProjectSlug(item.title)}`}
                   className="text-cyber-cyan hover:text-cyber-green transition-colors text-sm font-semibold flex items-center gap-1"
                   data-testid={`portfolio-link-${index}`}
                 >
                   View Project <ExternalLink className="w-3 h-3" />
-                </button>
+                </Link>
               </div>
             </div>
           ))}
