@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-8">
           <div>
             <div className="font-orbitron text-2xl font-bold text-cyber-cyan mb-4" data-testid="footer-logo">
-              &lt;CyberCode/&gt;
+              &lt;CloudyheadCo/&gt;
             </div>
             <p className="text-gray-400 leading-relaxed" data-testid="footer-description">
               Elite coding services for the digital frontier. Transforming visions into cyberpunk reality.
@@ -74,7 +74,7 @@ export default function Footer() {
         
         <div className="border-t border-cyber-cyan/30 mt-8 pt-8 text-center">
           <p className="text-gray-400" data-testid="footer-copyright">
-            © 2024 CyberCode Services. All rights reserved. | Engineered in the digital realm.
+            © 2024 CloudyheadCo Services. All rights reserved. | Engineered in the digital realm.
           </p>
         </div>
       </div>

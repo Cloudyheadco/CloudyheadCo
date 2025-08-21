@@ -22,11 +22,11 @@ export default function Navigation() {
         <div className="flex items-center justify-between">
           <div 
             className="font-orbitron text-2xl font-bold text-cyber-cyan glitch-text cursor-pointer" 
-            data-text="<CyberCode/>"
+            data-text="<CloudyheadCo/>"
             onClick={() => scrollToSection('home')}
             data-testid="logo"
           >
-            &lt;CyberCode/&gt;
+            &lt;CloudyheadCo/&gt;
           </div>
           
           <div className="hidden md:flex space-x-8">
