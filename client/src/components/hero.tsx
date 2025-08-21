@@ -22,9 +22,9 @@ export default function Hero() {
       
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         <h1 className="font-orbitron text-6xl md:text-8xl font-black mb-6" data-testid="hero-title">
-          <span className="glitch-text text-cyber-cyan" data-text="CYBER">CYBER</span>
+          <span className="glitch-text text-cyber-cyan" data-text="CLOUDYHEAD">CLOUDYHEAD</span>
           <br />
-          <span className="text-white">CODE</span>
+          <span className="glitch-text text-cyber-cyan" data-text="CO">CO</span><span className="text-white">de</span>
         </h1>
         
         <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed" data-testid="hero-description">
