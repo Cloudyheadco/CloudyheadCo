@@ -1,4 +1,4 @@
-import { Code, Smartphone, Brain, Cloud, Link, Shield, Check } from "lucide-react";
+import { Code, Smartphone, Brain, Gamepad2, Settings, UserCheck, Check } from "lucide-react";
 
 const services = [
   {
@@ -23,25 +23,25 @@ const services = [
     features: ["Neural Networks", "Data Analysis", "Computer Vision", "NLP Processing"]
   },
   {
-    icon: Cloud,
-    title: "Cloud Solutions",
-    description: "Scalable cloud infrastructure and DevOps solutions for modern application deployment and management.",
+    icon: Gamepad2,
+    title: "Game Development",
+    description: "Interactive games and entertainment applications with engaging gameplay mechanics and immersive experiences.",
     color: "cyber-purple",
-    features: ["AWS/Azure/GCP", "Docker & Kubernetes", "CI/CD Pipelines", "Monitoring & Scaling"]
+    features: ["Unity & Unreal Engine", "2D/3D Graphics", "Multiplayer Systems", "Cross-Platform Games"]
   },
   {
-    icon: Link,
-    title: "Blockchain Development",
-    description: "Decentralized applications and smart contracts built on secure blockchain networks.",
+    icon: Settings,
+    title: "Automated Tasks",
+    description: "Custom automation solutions to streamline workflows, reduce manual work, and increase productivity.",
     color: "cyber-cyan",
-    features: ["Smart Contracts", "DApp Development", "Web3 Integration", "Token Creation"]
+    features: ["Process Automation", "Data Processing", "Workflow Integration", "Task Scheduling"]
   },
   {
-    icon: Shield,
-    title: "Cybersecurity",
-    description: "Comprehensive security audits, penetration testing, and secure application development practices.",
+    icon: UserCheck,
+    title: "Retainment Solutions",
+    description: "User engagement and retention strategies through personalized experiences and loyalty systems.",
     color: "cyber-pink",
-    features: ["Security Audits", "Penetration Testing", "Secure Coding", "Vulnerability Assessment"]
+    features: ["User Analytics", "Engagement Tracking", "Loyalty Programs", "Personalization"]
   }
 ];
 
