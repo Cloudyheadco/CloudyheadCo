@@ -80,7 +80,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-gray-400 text-sm">Email</p>
-                    <p className="text-white font-semibold">contact@cybercode.dev</p>
+                    <p className="text-white font-semibold">cloudyheadco@gmail.com</p>
                   </div>
                 </div>
                 
@@ -90,7 +90,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-gray-400 text-sm">Phone</p>
-                    <p className="text-white font-semibold">+1 (555) 123-CYBER</p>
+                    <p className="text-white font-semibold">765-357-1063</p>
                   </div>
                 </div>
                 
