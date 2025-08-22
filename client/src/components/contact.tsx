@@ -263,6 +263,7 @@ export default function Contact() {
                               </SelectTrigger>
                             </FormControl>
                             <SelectContent className="bg-cyber-darker border-cyber-cyan/30">
+                              <SelectItem value="1k-5k">$1K - $5K</SelectItem>
                               <SelectItem value="5k-10k">$5K - $10K</SelectItem>
                               <SelectItem value="10k-25k">$10K - $25K</SelectItem>
                               <SelectItem value="25k-50k">$25K - $50K</SelectItem>
