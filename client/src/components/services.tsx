@@ -33,9 +33,9 @@ const services = [
   {
     icon: UserCheck,
     title: "Retainment Solutions",
-    description: "User engagement and retention strategies through personalized experiences and loyalty systems.",
+    description: "Ongoing maintenance and upkeep services to keep your apps and websites running smoothly long-term.",
     color: "cyber-pink",
-    features: ["User Analytics", "Engagement Tracking", "Loyalty Programs", "Personalization"]
+    features: ["Regular Updates", "Bug Fixes & Support", "Performance Monitoring", "Feature Enhancements"]
   },
   {
     icon: Palette,
