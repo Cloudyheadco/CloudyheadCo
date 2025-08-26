@@ -53,8 +53,8 @@ const projectsData: Record<string, ProjectData> = {
       "Positive user feedback on interface design"
     ]
   },
-  astara: {
-    id: "astara",
+  "astara-natal-chart-app": {
+    id: "astara-natal-chart-app",
     title: "Astara Natal Chart App",
     description: "Professional natal chart generator powered by Swiss Ephemeris for precise astrological calculations with asteroid tracking and interactive wheel visualization.",
     fullDescription: "Astara is a comprehensive astrological application that leverages the renowned Swiss Ephemeris database to generate highly accurate natal charts with precise planetary positions, house placements, and degree measurements. The app features extensive asteroid tracking capabilities, covering major asteroids like Chiron, Ceres, Pallas, Juno, and Vesta, alongside traditional planets. Users can explore their birth charts through an intuitive interactive wheel interface that displays all celestial bodies, aspects, and house cusps with professional-grade accuracy. The application calculates complex astrological elements including planetary aspects, house overlays, midpoints, and provides detailed interpretations for both traditional and modern astrological practices.",
