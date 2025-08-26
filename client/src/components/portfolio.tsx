@@ -74,7 +74,8 @@ export default function Portfolio() {
               <img 
                 src={item.image} 
                 alt={item.title}
-                className="w-full h-48 object-cover"
+                className={`w-full h-48 ${item.title === 'Astara Natal Chart App' ? 'object-contain bg-black' : 'object-cover'}`}
+                style={item.title === 'Astara Natal Chart App' ? { objectPosition: 'center top' } : {}}
                 data-testid={`portfolio-image-${index}`}
               />
               <div className="p-6 cyber-gradient">

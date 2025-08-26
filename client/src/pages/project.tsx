@@ -243,7 +243,8 @@ export default function Project() {
                         <img 
                           src={image} 
                           alt={`${project.title} screenshot ${index + 1}`}
-                          className="w-full h-auto object-cover"
+                          className={`w-full h-auto ${projectId === 'astara-natal-chart-app' ? 'object-contain' : 'object-cover'}`}
+                          style={projectId === 'astara-natal-chart-app' ? { objectPosition: 'center top' } : {}}
                         />
                       </div>
                     ))}
