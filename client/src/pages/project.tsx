@@ -315,12 +315,30 @@ export default function Project() {
                 <div className="neon-border rounded-lg p-6 cyber-gradient text-center">
                   <h3 className="font-orbitron text-xl font-bold text-white mb-4">Interested in Similar Work?</h3>
                   <p className="text-gray-300 mb-4">Let's discuss how I can help bring your project to life.</p>
-                  <Link 
-                    href="/#contact"
+                  <button 
+                    onClick={() => {
+                      // Navigate to homepage with contact hash
+                      window.location.href = '/#contact';
+                      
+                      // Use a longer delay and more robust scrolling
+                      setTimeout(() => {
+                        const element = document.getElementById('contact');
+                        if (element) {
+                          const headerOffset = 100; // Increased offset for fixed header
+                          const elementPosition = element.offsetTop;
+                          const offsetPosition = elementPosition - headerOffset;
+                          
+                          window.scrollTo({
+                            top: Math.max(0, offsetPosition),
+                            behavior: 'smooth'
+                          });
+                        }
+                      }, 300); // Increased delay
+                    }}
                     className="inline-flex items-center bg-gradient-to-r from-cyber-purple to-cyber-pink px-6 py-3 rounded neon-glow text-white font-semibold hover:scale-105 transform transition-all duration-300"
                   >
                     Get In Touch <ExternalLink className="w-4 h-4 ml-2" />
-                  </Link>
+                  </button>
                 </div>
               </div>
             </div>
