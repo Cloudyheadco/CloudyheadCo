@@ -113,7 +113,7 @@ const projectsData: Record<string, ProjectData> = {
     title: "Void",
     description: "Psychological horror game set in an old terminal chatroom where paranoia builds through uncomfortable noises and disturbing chat responses.",
     fullDescription: "Void is an immersive psychological horror experience that takes place entirely within the confines of an old, deteriorating terminal-based chatroom. As players engage in seemingly innocent conversations, the atmosphere gradually becomes more unsettling through a carefully crafted combination of ambient audio design and increasingly disturbing chat responses. The longer you remain in the chatroom, the more paranoid and uncomfortable you become, as strange noises echo through your headphones and the other users begin responding in ways that feel unnaturally knowing and menacing. The game expertly builds tension through minimalist design and atmospheric storytelling, creating a uniquely claustrophobic horror experience that stays with you long after you've logged off.",
-    images: ["https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"],
+    images: ["data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Crect width='800' height='600' fill='%23000000'/%3E%3C/svg%3E"],
     color: "cyber-pink",
     technologies: ["Unity", "C#", "FMOD Audio", "Terminal UI", "Procedural Text Generation"],
     category: "Horror Game",
