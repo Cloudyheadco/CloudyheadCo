@@ -27,10 +27,10 @@ const portfolioItems = [
   },
   {
     title: "Void",
-    description: "Minimalist digital workspace and productivity app focused on distraction-free content creation.",
+    description: "Psychological horror game set in an old terminal chatroom where paranoia builds through uncomfortable noises and disturbing chat responses.",
     image: "https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     color: "cyber-pink",
-    technologies: ["React", "Electron", "Local Storage"]
+    technologies: ["Unity", "C#", "FMOD Audio"]
   },
   {
     title: "Lost Paws",

@@ -111,27 +111,30 @@ const projectsData: Record<string, ProjectData> = {
   void: {
     id: "void",
     title: "Void",
-    description: "Minimalist digital workspace and productivity app focused on distraction-free content creation.",
-    fullDescription: "Void is a minimalist productivity application designed to eliminate distractions and enhance focus during creative work. The app provides a clean, distraction-free environment for writing, coding, and other creative tasks, with features that promote deep work and sustained concentration.",
+    description: "Psychological horror game set in an old terminal chatroom where paranoia builds through uncomfortable noises and disturbing chat responses.",
+    fullDescription: "Void is an immersive psychological horror experience that takes place entirely within the confines of an old, deteriorating terminal-based chatroom. As players engage in seemingly innocent conversations, the atmosphere gradually becomes more unsettling through a carefully crafted combination of ambient audio design and increasingly disturbing chat responses. The longer you remain in the chatroom, the more paranoid and uncomfortable you become, as strange noises echo through your headphones and the other users begin responding in ways that feel unnaturally knowing and menacing. The game expertly builds tension through minimalist design and atmospheric storytelling, creating a uniquely claustrophobic horror experience that stays with you long after you've logged off.",
     images: ["https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"],
     color: "cyber-pink",
-    technologies: ["React", "Electron", "Local Storage", "Markdown", "Typography.js"],
-    category: "Desktop Application",
-    duration: "2 months",
+    technologies: ["Unity", "C#", "FMOD Audio", "Terminal UI", "Procedural Text Generation"],
+    category: "Horror Game",
+    duration: "6 months",
     team: "Cloudyheadco",
     features: [
-      "Distraction-free writing environment",
-      "Markdown support with live preview",
-      "Focus mode with timer",
-      "Document organization system",
-      "Customizable themes and typography",
-      "Offline functionality"
+      "Retro terminal-based interface with authentic feel",
+      "Dynamic paranoia system that intensifies over time",
+      "Procedurally generated disturbing chat responses",
+      "Spatial 3D audio design for immersive horror experience",
+      "Multiple conversation paths leading to different psychological states",
+      "Subtle visual glitches that appear as paranoia increases",
+      "Save system that remembers your psychological state",
+      "Hidden narrative elements discovered through exploration"
     ],
     challenges: [
-      "Creating truly minimalist interface",
-      "Balancing functionality with simplicity",
-      "Optimizing performance for large documents",
-      "Cross-platform compatibility"
+      "Creating authentic retro terminal aesthetics",
+      "Balancing subtlety with effective horror pacing",
+      "Implementing dynamic audio systems for psychological tension",
+      "Developing AI that generates contextually disturbing responses",
+      "Managing player psychological state without breaking immersion"
     ],
   },
   "lost-paws": {
