@@ -19,11 +19,11 @@ const portfolioItems = [
     technologies: ["React Native", "Swiss Ephemeris", "Python Backend"]
   },
   {
-    title: "TerraPulse: Schumann Resonance",
-    description: "Earth frequency monitoring application tracking Schumann resonance patterns and environmental data.",
+    title: "TerraPulse",
+    description: "Schumann resonance monitoring app that records current and previous frequency spikes with mobile-friendly tracking for on-the-go monitoring.",
     image: "https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     color: "cyber-green",
-    technologies: ["React", "D3.js", "Real-time Data"]
+    technologies: ["React Native", "Real-time APIs", "Push Notifications"]
   },
   {
     title: "Void",

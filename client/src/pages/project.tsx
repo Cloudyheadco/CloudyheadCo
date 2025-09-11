@@ -17,7 +17,6 @@ interface ProjectData {
   team: string;
   features: string[];
   challenges: string[];
-  outcomes: string[];
 }
 
 const projectsData: Record<string, ProjectData> = {
@@ -46,12 +45,6 @@ const projectsData: Record<string, ProjectData> = {
       "Optimizing map performance with multiple markers",
       "Creating intuitive user interface for quick reporting"
     ],
-    outcomes: [
-      "Successfully deployed to app stores",
-      "Active community of road safety advocates",
-      "Improved local road maintenance awareness",
-      "Positive user feedback on interface design"
-    ]
   },
   "astara-natal-chart-app": {
     id: "astara-natal-chart-app",
@@ -84,45 +77,35 @@ const projectsData: Record<string, ProjectData> = {
       "Implementing accurate house cusp calculations",
       "Designing intuitive touch interactions for chart exploration"
     ],
-    outcomes: [
-      "Achieved sub-arcsecond accuracy in planetary positions",
-      "Successfully integrated 50+ asteroids with real-time tracking",
-      "Smooth 60fps wheel interactions on mobile devices",
-      "Professional astrologers endorsement for calculation accuracy",
-      "Featured in major astrology publications and forums",
-      "Growing user base of serious astrology practitioners"
-    ]
   },
   terrapulse: {
     id: "terrapulse",
-    title: "TerraPulse: Schumann Resonance",
-    description: "Earth frequency monitoring application tracking Schumann resonance patterns and environmental data.",
-    fullDescription: "TerraPulse monitors and visualizes the Earth's Schumann resonance frequencies in real-time. This scientific application tracks the natural electromagnetic frequencies of our planet, providing insights into global atmospheric conditions and their potential effects on human consciousness and well-being.",
+    title: "TerraPulse",
+    description: "Schumann resonance monitoring app that records current and previous frequency spikes with mobile-friendly tracking for on-the-go monitoring.",
+    fullDescription: "TerraPulse is a specialized mobile application designed for tracking Earth's natural electromagnetic frequencies known as Schumann resonance. The app continuously monitors and records current frequency spikes while maintaining a comprehensive historical database of previous readings. With its mobile-optimized interface, users can track these natural electromagnetic patterns wherever they go, making it perfect for researchers, health enthusiasts, and those interested in Earth's natural rhythms. The app provides real-time alerts for significant frequency changes and offers detailed analytics of frequency patterns over time.",
     images: ["https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"],
     color: "cyber-green",
-    technologies: ["React", "D3.js", "Real-time Data", "Scientific APIs", "WebSocket"],
-    category: "Web Application",
-    duration: "3 months",
+    technologies: ["React Native", "Real-time APIs", "Local Storage", "Push Notifications", "Data Visualization"],
+    category: "Mobile App",
+    duration: "4 months",
     team: "Solo Developer",
     features: [
-      "Real-time frequency monitoring",
-      "Historical data visualization",
-      "Interactive frequency charts",
-      "Global monitoring stations data",
-      "Frequency analysis tools",
-      "Educational content about Schumann resonance"
+      "Real-time Schumann resonance frequency tracking",
+      "Historical frequency spike database",
+      "Mobile-optimized interface for on-the-go monitoring",
+      "Push notifications for significant frequency changes",
+      "Offline data storage and sync capabilities",
+      "Frequency trend analysis and charts",
+      "Customizable spike threshold alerts",
+      "Daily and weekly frequency reports",
+      "Background monitoring with low battery impact"
     ],
     challenges: [
-      "Processing complex scientific data",
-      "Creating real-time visualizations",
-      "Ensuring data accuracy and reliability",
-      "Making scientific content accessible"
-    ],
-    outcomes: [
-      "Valuable tool for researchers",
-      "Educational resource for students",
-      "Recognition in scientific communities",
-      "Consistent real-time data delivery"
+      "Implementing reliable real-time frequency data acquisition",
+      "Optimizing battery usage for continuous background monitoring",
+      "Creating intuitive data visualization for complex frequency patterns",
+      "Ensuring accurate spike detection algorithms",
+      "Managing large amounts of historical frequency data efficiently"
     ]
   },
   void: {
@@ -150,12 +133,6 @@ const projectsData: Record<string, ProjectData> = {
       "Optimizing performance for large documents",
       "Cross-platform compatibility"
     ],
-    outcomes: [
-      "Improved productivity for users",
-      "Positive feedback on minimalist design",
-      "Growing community of writers and creators",
-      "Featured in productivity tool lists"
-    ]
   },
   "lost-paws": {
     id: "lost-paws",
@@ -182,12 +159,6 @@ const projectsData: Record<string, ProjectData> = {
       "Managing sensitive pet owner data",
       "Creating intuitive emergency reporting"
     ],
-    outcomes: [
-      "Successful pet reunifications",
-      "Strong community adoption",
-      "Partnership with local shelters",
-      "Recognition from animal welfare organizations"
-    ]
   }
 };
 
@@ -276,27 +247,15 @@ export default function Project() {
                   </div>
                 </div>
 
-                {/* Challenges & Outcomes */}
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div>
-                    <h2 className="font-orbitron text-xl font-bold text-white mb-4">Technical Challenges</h2>
-                    <div className="neon-border rounded-lg p-4 cyber-gradient">
-                      <ul className="space-y-2 text-sm">
-                        {project.challenges.map((challenge, index) => (
-                          <li key={index} className="text-gray-400">• {challenge}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                  <div>
-                    <h2 className="font-orbitron text-xl font-bold text-white mb-4">Project Outcomes</h2>
-                    <div className="neon-border rounded-lg p-4 cyber-gradient">
-                      <ul className="space-y-2 text-sm">
-                        {project.outcomes.map((outcome, index) => (
-                          <li key={index} className="text-gray-400">• {outcome}</li>
-                        ))}
-                      </ul>
-                    </div>
+                {/* Technical Challenges */}
+                <div>
+                  <h2 className="font-orbitron text-xl font-bold text-white mb-4">Technical Challenges</h2>
+                  <div className="neon-border rounded-lg p-4 cyber-gradient">
+                    <ul className="space-y-2 text-sm">
+                      {project.challenges.map((challenge, index) => (
+                        <li key={index} className="text-gray-400">• {challenge}</li>
+                      ))}
+                    </ul>
                   </div>
                 </div>
               </div>
