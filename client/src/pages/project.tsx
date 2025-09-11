@@ -30,7 +30,7 @@ const projectsData: Record<string, ProjectData> = {
     technologies: ["React Native", "Geolocation", "Firebase", "Google Maps API", "Push Notifications"],
     category: "Mobile App",
     duration: "4 months",
-    team: "Solo Developer",
+    team: "Cloudyheadco",
     features: [
       "Real-time hazard reporting and mapping",
       "GPS-based location tracking",
@@ -56,7 +56,7 @@ const projectsData: Record<string, ProjectData> = {
     technologies: ["React Native", "Swiss Ephemeris", "Python Backend", "Astronomical Algorithms", "Canvas API", "SQLite"],
     category: "Mobile App",
     duration: "8 months",
-    team: "Solo Developer",
+    team: "Cloudyheadco",
     features: [
       "Swiss Ephemeris integration for astronomical accuracy",
       "Interactive natal chart wheel with 360° visualization",
@@ -88,7 +88,7 @@ const projectsData: Record<string, ProjectData> = {
     technologies: ["React Native", "Real-time APIs", "Local Storage", "Push Notifications", "Data Visualization"],
     category: "Mobile App",
     duration: "4 months",
-    team: "Solo Developer",
+    team: "Cloudyheadco",
     features: [
       "Real-time Schumann resonance frequency tracking",
       "Historical frequency spike database",
@@ -118,7 +118,7 @@ const projectsData: Record<string, ProjectData> = {
     technologies: ["React", "Electron", "Local Storage", "Markdown", "Typography.js"],
     category: "Desktop Application",
     duration: "2 months",
-    team: "Solo Developer",
+    team: "Cloudyheadco",
     features: [
       "Distraction-free writing environment",
       "Markdown support with live preview",
@@ -144,7 +144,7 @@ const projectsData: Record<string, ProjectData> = {
     technologies: ["React Native", "Firebase", "Geolocation", "Image Recognition", "Push Notifications"],
     category: "Mobile App",
     duration: "5 months",
-    team: "Solo Developer",
+    team: "Cloudyheadco",
     features: [
       "Lost pet reporting system",
       "Community alert network",
