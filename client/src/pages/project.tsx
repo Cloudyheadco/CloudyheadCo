@@ -317,23 +317,13 @@ export default function Project() {
                   <p className="text-gray-300 mb-4">Let's discuss how I can help bring your project to life.</p>
                   <button 
                     onClick={() => {
-                      // Navigate to homepage with contact hash
-                      window.location.href = '/#contact';
-                      
-                      // Use a longer delay and more robust scrolling
+                      window.location.href = '/';
                       setTimeout(() => {
                         const element = document.getElementById('contact');
                         if (element) {
-                          const headerOffset = 100; // Increased offset for fixed header
-                          const elementPosition = element.offsetTop;
-                          const offsetPosition = elementPosition - headerOffset;
-                          
-                          window.scrollTo({
-                            top: Math.max(0, offsetPosition),
-                            behavior: 'smooth'
-                          });
+                          element.scrollIntoView({ behavior: 'smooth' });
                         }
-                      }, 300); // Increased delay
+                      }, 200);
                     }}
                     className="inline-flex items-center bg-gradient-to-r from-cyber-purple to-cyber-pink px-6 py-3 rounded neon-glow text-white font-semibold hover:scale-105 transform transition-all duration-300"
                   >
