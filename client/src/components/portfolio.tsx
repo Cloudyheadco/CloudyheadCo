@@ -2,6 +2,7 @@ import { ExternalLink } from "lucide-react";
 import { Link } from "wouter";
 import trippitScreenshot from "@assets/Screenshot (3)_1755805190185.png";
 import astaraScreenshot from "@assets/astara-screenshot.jpeg";
+import lostPawsImage from "@assets/lost-paws-logo.png";
 
 const portfolioItems = [
   {
@@ -35,7 +36,7 @@ const portfolioItems = [
   {
     title: "Lost Paws",
     description: "Pet recovery platform connecting lost pet owners with local community members and shelters.",
-    image: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    image: lostPawsImage,
     color: "cyber-cyan",
     technologies: ["React Native", "Firebase", "Geolocation"]
   }

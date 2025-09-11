@@ -3,6 +3,7 @@ import { ArrowLeft, ExternalLink, Calendar, Users, Code } from "lucide-react";
 import { Link } from "wouter";
 import trippitScreenshot from "@assets/Screenshot (3)_1755805190185.png";
 import astaraScreenshot from "@assets/astara-screenshot.jpeg";
+import lostPawsImage from "@assets/lost-paws-logo.png";
 
 interface ProjectData {
   id: string;
@@ -142,7 +143,7 @@ const projectsData: Record<string, ProjectData> = {
     title: "Lost Paws",
     description: "Pet recovery platform connecting lost pet owners with local community members and shelters.",
     fullDescription: "Lost Paws is a comprehensive pet recovery platform that harnesses the power of community to help reunite lost pets with their families. The app provides tools for posting missing pet alerts, organizing search efforts, and connecting with local shelters and rescue organizations.",
-    images: ["https://images.unsplash.com/photo-1601758228041-f3b2795255f1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"],
+    images: [lostPawsImage],
     color: "cyber-cyan",
     technologies: ["React Native", "Firebase", "Geolocation", "Image Recognition", "Push Notifications"],
     category: "Mobile App",
