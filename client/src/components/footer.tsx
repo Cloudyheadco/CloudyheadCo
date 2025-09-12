@@ -74,7 +74,7 @@ export default function Footer() {
         
         <div className="border-t border-cyber-cyan/30 mt-8 pt-8 text-center">
           <p className="text-gray-400" data-testid="footer-copyright">
-            © 2024 CloudyheadCo Services. All rights reserved. | Engineered in the digital realm.
+            © 2025 CloudyheadCo Services. All rights reserved. | Engineered in the digital realm.
           </p>
         </div>
       </div>
