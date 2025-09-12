@@ -68,6 +68,8 @@ export default function Footer() {
               <li><span className="text-gray-400">Python & AI/ML</span></li>
               <li><span className="text-gray-400">Blockchain & Web3</span></li>
               <li><span className="text-gray-400">Cloud & DevOps</span></li>
+              <li><span className="text-gray-400">Swift & Xcode</span></li>
+              <li><span className="text-gray-400">VS Code</span></li>
             </ul>
           </div>
         </div>
