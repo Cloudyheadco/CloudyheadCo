@@ -51,6 +51,9 @@ export default function Contact() {
   });
 
   const onSubmit = (data: InsertBookingInquiry) => {
+    console.log("Form submission data:", data);
+    console.log("Form validation status:", form.formState.isValid);
+    console.log("Form errors:", form.formState.errors);
     bookingMutation.mutate(data);
   };
 
@@ -323,7 +326,8 @@ export default function Contact() {
                     type="submit" 
                     className="w-full bg-gradient-to-r from-cyber-green to-cyber-cyan px-8 py-4 rounded-lg neon-glow text-cyber-dark font-bold text-lg hover:scale-105 transform transition-all duration-300"
                     disabled={bookingMutation.isPending}
-                    data-testid="button-submit"
+                    data-testid="submit-button"
+                    style={{ position: 'relative', zIndex: 10 }}
                   >
                     <Rocket className="mr-2 w-5 h-5" />
                     {bookingMutation.isPending ? "Processing..." : "Initialize Project"}
